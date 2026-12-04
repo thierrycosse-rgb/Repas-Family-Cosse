@@ -332,7 +332,8 @@ const R = [
  {id:"dl3",fm:1,t:"dl",n:"Yaourt au lait d'amande nature sans sucre, pointe de cannelle",min:0,p:1,a:"Sans cuisson",s:"Laitage",ing:"Yaourt au lait d'amande nature:1pc|Cannelle"},
  {id:"dl4",fm:1,t:"dl",n:"Cinq à six fraises",min:0,p:1,a:"Sans cuisson",s:"Fruit",ing:"Fraises:80g"},
  {id:"dl5",fm:1,t:"dl",n:"Petite poignée de myrtilles",min:0,p:0,a:"Sans cuisson",s:"Fruit",ing:"Myrtilles:60g"},
- {id:"dp1",fm:1,t:"dp",n:"Yaourt grec sans lactose, chocolat noir 70 % et noix de pécan",min:2,p:15,a:"Sans cuisson",s:"Laitage",ing:"Yaourt grec sans lactose:150g|Chocolat noir 70 %:10g|Noix de pécan:8g"}
+ {id:"dp1",fm:1,t:"dp",n:"Yaourt grec sans lactose, chocolat noir 70 % et noix de pécan",min:2,p:15,a:"Sans cuisson",s:"Laitage",ing:"Yaourt grec sans lactose:150g|Chocolat noir 70 %:10g|Noix de pécan:8g"},
+ {id:"pl26",fm:1,t:"pl",n:"Riz à la cantonaise",min:25,p:31,a:"Wok",s:"Asiatique",ing:"Riz basmati:85g|Œufs:0.75pc|Jambon blanc:40g|Crevettes décortiquées:50g|Carottes:35g|Poireaux (vert):20g|Huile d'olive|Sel, poivre",prep:"Cuire le riz basmati la veille et le garder au frais : froid, il saute mieux au wok."}
 ];
 R.forEach(r=>{r.items=r.ing.split("|").map(s=>{const m=s.match(/^(.*):([\d.]+)(g|ml|pc)$/);return m?{name:m[1],q:+m[2],u:m[3]}:{name:s,q:0,u:""}})});
 const KNOWN_UNIT={};R.forEach(r=>r.items.forEach(i=>{if(!(i.name in KNOWN_UNIT))KNOWN_UNIT[i.name]=i.u}));
